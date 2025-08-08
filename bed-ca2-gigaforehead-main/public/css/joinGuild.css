@@ -1,0 +1,32 @@
+.join-guild-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.join-guild-container h3 {
+  margin-bottom: 15px;
+}
+
+#guildSelect {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+#joinGuildForm button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.message {
+  margin-top: 10px;
+  font-weight: bold;
+}

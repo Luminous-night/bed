@@ -1,0 +1,83 @@
+body {
+  background: linear-gradient(to bottom right, #cceeff, #b3d9ff);
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.leaderboard-wrapper {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.leaderboard-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.leaderboard-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  position: relative;
+}
+
+.leaderboard-column {
+  flex: 1;
+  max-height: 420px; /* fits ~5 cards */
+  overflow-y: auto;
+  padding: 0 10px;
+}
+
+.leaderboard-subtitle {
+  position: sticky;
+  top: 0;
+  background: #f9f9f9;
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 10px 0;
+  text-align: center;
+  z-index: 2;
+  border-bottom: 1px solid #ccc;
+}
+
+
+.leaderboard-column::-webkit-scrollbar {
+  width: 6px;
+}
+.leaderboard-column::-webkit-scrollbar-thumb {
+  background-color: #aaa;
+  border-radius: 4px;
+}
+
+.leaderboard-card {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 16px;
+  text-align: center;
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+/* Vertical divider between columns */
+.leaderboard-columns::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background-color: #ccc;
+  transform: translateX(-50%);
+}
